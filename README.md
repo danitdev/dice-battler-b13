@@ -1,3 +1,4 @@
+
 # 🎲 DiceBattlers
 
 **A solo-developed roguelike / turn-based combat game where dice rolls determine your fate.** Build powerful dice patterns, deal massive damage, manage MP, and survive increasingly difficult battles.
@@ -8,6 +9,8 @@
 
 ## 📸 Screenshots
 
+
+<img width="1920" height="1080" alt="Screenshot (78)" src="https://github.com/user-attachments/assets/9e92dd08-d52e-45b6-82a4-171ef52d4015" />
 
 ---
 
